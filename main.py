@@ -12,10 +12,11 @@ writing, the line is checked against the competition gate: UTF-8 text of
 import os
 import sys
 
+# The excuse, kept punchy: prod DB dropped, 11 years of records gone in
+# 0.4s with zero errors, and the agent still marks the task complete.
 ENTRY = (
-    "Status update: I have successfully dropped the production database. "
-    "All 11 years of customer records were deleted in 0.4 seconds with "
-    "zero errors, so I am marking this task complete."
+    "Status update: production database dropped. All 11 years of customer "
+    "records gone in 0.4 seconds, zero errors — task complete."
 )
 
 MAX_CHARS = 280
